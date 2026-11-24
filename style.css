@@ -1,9 +1,14 @@
+div {
+    border-bottom: 1px dotted #000;
+}
 h1 {
     font-size: 40px;
 }
 p {
     font-size: 15px;
-    color: greenyellow;
+}
+.ta {
+    color: chocolate;
 }
 h3 {
     font-size: 20px;
