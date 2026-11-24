@@ -1,13 +1,31 @@
 div {
     border-bottom: 1px dotted #000;
 }
+.ta1 {
+    background: red;
+}
+.ta2 {
+    background: blue;
+}
+.ta3 {
+    background: gold;
+}
+.ta4 {
+    background: darkcyan;
+}
+.ta5 {
+    background: greenyellow;
+}
+.ta6 {
+    background: orange;
+}
 h1 {
     font-size: 40px;
 }
 p {
     font-size: 15px;
 }
-.ta {
+.tap {
     color: chocolate;
 }
 h3 {
