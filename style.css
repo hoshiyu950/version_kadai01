@@ -2,7 +2,11 @@ div {
     border-bottom: 1px dotted #000;
 }
 .ta1 {
+<<<<<<< HEAD
     background: yellow;
+=======
+    background: pink;
+>>>>>>> header
 }
 .ta2 {
     background: blue;
